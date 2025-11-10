@@ -1,0 +1,17 @@
+Password to the exe is 999
+
+Main exe from installer does not have the password
+
+So this is a exe for my website for the people that cant run edge while playing big cpu usage games. - the website - https://lljw.homieshouse.net/
+I would like if you can show support to the site 
+
+The installer is the full exe with all its open source 
+
+RIP 999 LLJW 🕊️
+
+Ps. there is no worrying about updates everything is auto updated 
+
+basically the exe is made using a bat file that redirects you to the link but it opens in a single window that saves cpu usage
+
+Will be making a apk for this in the future and maybe a ipa will try to get all of these on the stores 
+
