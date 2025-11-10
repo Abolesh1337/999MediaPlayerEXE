@@ -1,0 +1,6 @@
+@echo off
+:: Launch Edge in app mode
+start "" msedge --app="https://lljw.homieshouse.net/"
+
+:: Exit immediately so BAT window closes
+exit
